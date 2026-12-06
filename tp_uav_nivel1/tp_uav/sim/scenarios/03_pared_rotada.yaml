@@ -1,0 +1,8 @@
+description: "Pared rotada 30 grados en yaw y ventana desplazada: prueba la geometria general de T_v"
+params:
+  wall: {default_position: [0.2, 0.3, 1.2], yaw_deg: 30.0}
+  mission: {goal: [1.2, 1.0, 0.9]}
+sim:
+  seed: 3
+  origin: [-1.0, -1.2, 0.0]
+expect: {outcome: DONE}

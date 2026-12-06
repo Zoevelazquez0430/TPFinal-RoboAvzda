@@ -1,0 +1,9 @@
+description: "Igual que E5 pero SIN maniobra de escape: aterrizar en vertical dentro de la ventana choca la pared"
+params:
+  safety: {escape_wall_before_landing: false}
+sim:
+  seed: 11
+  origin: [-1.2, -1.0, 0.0]
+  faults:
+    - {type: pose_dropout, t0: 10.0, t1: 12.0}
+expect: {outcome: EMERGENCY, emergency_code: POSE_TIMEOUT, xfail: ["Nunca choca la PARED (verdad)"]}

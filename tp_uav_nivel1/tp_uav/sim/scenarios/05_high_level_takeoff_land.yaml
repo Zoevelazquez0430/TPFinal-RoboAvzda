@@ -1,0 +1,7 @@
+description: "Despegue y aterrizaje con takeoff()/land() de alto nivel del CF"
+params:
+  mission: {takeoff_land_mode: high_level}
+sim:
+  seed: 5
+  origin: [-1.2, -1.0, 0.0]
+expect: {outcome: DONE}

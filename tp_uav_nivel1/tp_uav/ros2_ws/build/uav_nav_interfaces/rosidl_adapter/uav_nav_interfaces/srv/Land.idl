@@ -1,0 +1,21 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from uav_nav_interfaces/srv/Land.srv
+// generated code does not contain a copyright notice
+
+
+module uav_nav_interfaces {
+  module srv {
+    @verbatim (language="comment", text=
+      "Aterrizaje de alto nivel: bajar a `height` (absoluta, m) en `duration` (s)")
+    struct Land_Request {
+      float height;
+
+      float duration;
+    };
+    struct Land_Response {
+      boolean success;
+
+      string message;
+    };
+  };
+};

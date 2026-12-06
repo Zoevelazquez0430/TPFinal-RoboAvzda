@@ -1,0 +1,8 @@
+description: "Se pierde la pose justo cuando esta dentro de la VENTANA -> escape por la normal y despues aterrizaje (sin tocar la pared)"
+params: {}
+sim:
+  seed: 11
+  origin: [-1.2, -1.0, 0.0]
+  faults:
+    - {type: pose_dropout, t0: 10.0, t1: 12.0}
+expect: {outcome: EMERGENCY, emergency_code: POSE_TIMEOUT}

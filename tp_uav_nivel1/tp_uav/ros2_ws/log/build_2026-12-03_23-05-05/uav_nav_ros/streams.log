@@ -1,0 +1,32 @@
+[0.554s] Invoking command in '/home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/build/uav_nav_ros': AMENT_PREFIX_PATH=/home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces LD_LIBRARY_PATH=/home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/build/uav_nav_ros/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_ros/lib/python3.10/site-packages:/home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/lib/python3.10/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(uav) /home/zoe/venvs/uav/bin/python -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/build/uav_nav_ros/build --no-deps symlink_data
+[0.760s] running develop
+[0.910s] running egg_info
+[0.910s] creating uav_nav_ros.egg-info
+[0.910s] writing uav_nav_ros.egg-info/PKG-INFO
+[0.910s] writing dependency_links to uav_nav_ros.egg-info/dependency_links.txt
+[0.910s] writing entry points to uav_nav_ros.egg-info/entry_points.txt
+[0.910s] writing requirements to uav_nav_ros.egg-info/requires.txt
+[0.910s] writing top-level names to uav_nav_ros.egg-info/top_level.txt
+[0.910s] writing manifest file 'uav_nav_ros.egg-info/SOURCES.txt'
+[0.911s] reading manifest file 'uav_nav_ros.egg-info/SOURCES.txt'
+[0.912s] writing manifest file 'uav_nav_ros.egg-info/SOURCES.txt'
+[0.913s] running build_ext
+[0.913s] Creating /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_ros/lib/python3.10/site-packages/uav-nav-ros.egg-link (link to .)
+[0.913s] Installing cf_driver script to /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_ros/lib/uav_nav_ros
+[0.913s] Installing mission_node script to /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_ros/lib/uav_nav_ros
+[0.914s] Installing wall_publisher script to /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_ros/lib/uav_nav_ros
+[0.914s] 
+[0.914s] Installed /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/build/uav_nav_ros
+[0.914s] running symlink_data
+[0.914s] creating /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_ros/share/ament_index
+[0.914s] creating /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_ros/share/ament_index/resource_index
+[0.914s] creating /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_ros/share/ament_index/resource_index/packages
+[0.914s] symbolically linking /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/build/uav_nav_ros/resource/uav_nav_ros -> /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_ros/share/ament_index/resource_index/packages
+[0.914s] symbolically linking /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/build/uav_nav_ros/package.xml -> /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_ros/share/uav_nav_ros
+[0.914s] creating /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_ros/share/uav_nav_ros/launch
+[0.914s] symbolically linking /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/build/uav_nav_ros/launch/crazysim_mission.launch.py -> /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_ros/share/uav_nav_ros/launch
+[0.914s] creating /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_ros/share/uav_nav_ros/config
+[0.914s] symbolically linking /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/build/uav_nav_ros/config/params.yaml -> /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_ros/share/uav_nav_ros/config
+[0.914s] creating /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_ros/share/uav_nav_ros/rviz
+[0.914s] symbolically linking /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/build/uav_nav_ros/rviz/uav.rviz -> /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_ros/share/uav_nav_ros/rviz
+[0.938s] Invoked command in '/home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/build/uav_nav_ros' returned '0': AMENT_PREFIX_PATH=/home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces LD_LIBRARY_PATH=/home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/build/uav_nav_ros/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_ros/lib/python3.10/site-packages:/home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/lib/python3.10/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(uav) /home/zoe/venvs/uav/bin/python -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/build/uav_nav_ros/build --no-deps symlink_data

@@ -1,0 +1,62 @@
+# ==========================================================================
+#  Parametros del sistema de navegacion (Nivel 1)
+#  TODO lo que dice la consigna esta aca: nada fijo en el codigo (punto 5.3).
+#  Los marcados con (*) NO tienen valor en la consigna: son supuestos nuestros
+#  hasta que los profes confirmen.
+# ==========================================================================
+
+arena:                      # ENTORNO (2.1)
+  x_lim: [-2.0, 2.0]        # [m]
+  y_lim: [-2.0, 2.0]        # [m]
+  z_lim: [0.0, 2.0]         # [m]
+  plan_margin: 0.15         # (*) margen interno que usa el PLANIFICADOR respecto de los bordes [m]
+
+wall:                       # PARED + VENTANA (2.2)
+  thickness: 0.05           # (*) Delta_P, espesor de la pared [m]
+  window_radius: 0.25       # (*) r_v, radio de la ventana [m]
+  clearance: 0.30           # (*) D_P, distancia minima al plano de la pared fuera de la ventana [m]
+  normal_axis: x            # (*) que columna de R_v es la normal a la pared (x, y o z)
+  # T_v por defecto. En el vuelo real llega por un topico PoseStamped; esto se usa
+  # solo si no hay topico (simulacion).
+  default_position: [0.0, 0.0, 1.0]           # t_v [m]
+  default_quaternion_xyzw: [0.0, 0.0, 0.0, 1.0]
+
+drone:
+  radius: 0.06              # (*) radio de la esfera que envuelve al CF (helices incluidas) [m]
+
+mission:                    # MISION (3.1 y 3.3)
+  goal: [1.3, 0.8, 1.0]     # OBJETIVO [m] (ORIGEN = primera pose recibida)
+  takeoff_height: 0.50      # altura sobre ORIGEN al terminar el despegue [m]
+  min_flight_height: 0.50   # altura minima de vuelo [m]
+  hover_time: 2.0           # permanencia en OBJETIVO [s]
+  position_tol: 0.06        # (*) error de posicion para considerar "llegue" / "estable" [m]
+  settle_time: 0.30         # (*) tiempo dentro de tolerancia para dar por cumplida una etapa [s]
+  land_cutoff_height: 0.04  # (*) altura sobre ORIGEN a la que se apagan motores [m]
+  takeoff_land_mode: planner   # planner: lo hacen nuestros modulos | high_level: takeoff()/land() del CF
+
+planner:
+  v_max: 0.50               # (*) velocidad maxima de referencia [m/s]
+  a_max: 0.60               # (*) aceleracion maxima de referencia [m/s^2]
+  v_max_vertical: 0.30      # (*) para despegue y aterrizaje [m/s]
+  min_segment_time: 1.0     # (*) [s]
+  window_approach_extra: 0.10  # (*) los puntos de aproximacion quedan a D_P + esto de la pared [m]
+  window_min_margin: 0.05   # (*) exige r_v - radio_dron >= esto, si no la ventana no es "pasable" [m]
+
+follower:
+  rate_hz: 50.0             # frecuencia de envio de comandos [Hz]
+  mode: velocity            # velocity: v = v_ref + Kp (p_ref - p) | position: manda p_ref
+  kp: 1.5                   # (*) ganancia proporcional [1/s]
+  accel_ff_time: 0.25       # (*) tau_ff: feedforward de aceleracion, compensa el lazo de velocidad del CF [s]
+  v_cmd_max: 0.80           # (*) saturacion de la velocidad comandada [m/s]
+
+safety:                     # PARADA DE EMERGENCIA (3.2)
+  pose_timeout: 0.20        # sin pose por mas de esto -> emergencia [s]
+  min_inter_drone_distance: 0.15   # [m] (no aplica en Nivel 1, queda implementado)
+  bounds_tolerance: 0.05    # (*) tolerancia de los limites del ENTORNO (ruido del mocap en el piso) [m]
+  max_tracking_error: 0.40  # (*) mecanismo extra: error de seguimiento excesivo [m]; <=0 lo desactiva
+  emergency_land_speed: 0.30   # (*) velocidad de descenso en emergencia [m/s]
+  # Si la emergencia salta cerca de la PARED (p.ej. cruzando la VENTANA), bajar en
+  # vertical la hace chocar contra el borde inferior. Primero se aleja por la normal
+  # hasta D_P (lado mas cercano) y recien ahi aterriza.
+  escape_wall_before_landing: true
+  escape_speed: 0.30           # (*) [m/s]

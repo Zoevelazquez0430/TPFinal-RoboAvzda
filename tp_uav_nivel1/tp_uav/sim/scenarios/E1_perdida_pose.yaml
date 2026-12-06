@@ -1,0 +1,8 @@
+description: "El mocap deja de publicar 0.5 s en pleno vuelo -> POSE_TIMEOUT"
+params: {}
+sim:
+  seed: 7
+  origin: [-1.2, -1.0, 0.0]
+  faults:
+    - {type: pose_dropout, t0: 9.0, t1: 9.5}
+expect: {outcome: EMERGENCY, emergency_code: POSE_TIMEOUT}

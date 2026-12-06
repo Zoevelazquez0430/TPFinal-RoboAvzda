@@ -1,0 +1,30 @@
+running develop
+running egg_info
+creating uav_nav_ros.egg-info
+writing uav_nav_ros.egg-info/PKG-INFO
+writing dependency_links to uav_nav_ros.egg-info/dependency_links.txt
+writing entry points to uav_nav_ros.egg-info/entry_points.txt
+writing requirements to uav_nav_ros.egg-info/requires.txt
+writing top-level names to uav_nav_ros.egg-info/top_level.txt
+writing manifest file 'uav_nav_ros.egg-info/SOURCES.txt'
+reading manifest file 'uav_nav_ros.egg-info/SOURCES.txt'
+writing manifest file 'uav_nav_ros.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_ros/lib/python3.10/site-packages/uav-nav-ros.egg-link (link to .)
+Installing cf_driver script to /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_ros/lib/uav_nav_ros
+Installing mission_node script to /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_ros/lib/uav_nav_ros
+Installing wall_publisher script to /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_ros/lib/uav_nav_ros
+
+Installed /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/build/uav_nav_ros
+running symlink_data
+creating /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_ros/share/ament_index
+creating /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_ros/share/ament_index/resource_index
+creating /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_ros/share/ament_index/resource_index/packages
+symbolically linking /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/build/uav_nav_ros/resource/uav_nav_ros -> /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_ros/share/ament_index/resource_index/packages
+symbolically linking /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/build/uav_nav_ros/package.xml -> /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_ros/share/uav_nav_ros
+creating /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_ros/share/uav_nav_ros/launch
+symbolically linking /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/build/uav_nav_ros/launch/crazysim_mission.launch.py -> /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_ros/share/uav_nav_ros/launch
+creating /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_ros/share/uav_nav_ros/config
+symbolically linking /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/build/uav_nav_ros/config/params.yaml -> /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_ros/share/uav_nav_ros/config
+creating /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_ros/share/uav_nav_ros/rviz
+symbolically linking /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/build/uav_nav_ros/rviz/uav.rviz -> /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_ros/share/uav_nav_ros/rviz

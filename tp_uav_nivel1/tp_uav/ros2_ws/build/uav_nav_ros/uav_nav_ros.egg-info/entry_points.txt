@@ -1,0 +1,5 @@
+[console_scripts]
+cf_driver = uav_nav_ros.cf_driver_node:main
+mission_node = uav_nav_ros.mission_node:main
+mocap_bridge = uav_nav_ros.mocap_bridge_node:main
+wall_publisher = uav_nav_ros.wall_publisher_node:main

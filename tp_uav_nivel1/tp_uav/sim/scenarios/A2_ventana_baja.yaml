@@ -1,0 +1,6 @@
+description: "Ventana demasiado baja: cruzarla violaria la altura minima -> plan rechazado"
+params:
+  wall: {default_position: [0.0, 0.0, 0.40]}
+sim:
+  origin: [-1.2, -1.0, 0.0]
+expect: {outcome: ABORTED}

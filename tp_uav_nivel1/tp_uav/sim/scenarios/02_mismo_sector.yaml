@@ -1,0 +1,7 @@
+description: "OBJETIVO del mismo lado de la pared: vuelo directo, sin cruzar"
+params:
+  mission: {goal: [-1.0, 1.2, 1.2]}
+sim:
+  seed: 2
+  origin: [-1.2, -1.0, 0.0]
+expect: {outcome: DONE}

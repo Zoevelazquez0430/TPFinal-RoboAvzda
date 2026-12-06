@@ -1,0 +1,20 @@
+[0.517s] Invoking command in '/home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/build/uav_nav_ros': AMENT_PREFIX_PATH=/home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces LD_LIBRARY_PATH=/home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/lib:${LD_LIBRARY_PATH} PS1=(uav) PYTHONPATH=/home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/build/uav_nav_ros/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_ros/lib/python3.10/site-packages:/home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/lib/python3.10/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(uav) /home/zoe/venvs/uav/bin/python -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/build/uav_nav_ros/build --no-deps symlink_data
+[0.762s] running develop
+[0.927s] running egg_info
+[0.944s] writing uav_nav_ros.egg-info/PKG-INFO
+[0.944s] writing dependency_links to uav_nav_ros.egg-info/dependency_links.txt
+[0.944s] writing entry points to uav_nav_ros.egg-info/entry_points.txt
+[0.944s] writing requirements to uav_nav_ros.egg-info/requires.txt
+[0.944s] writing top-level names to uav_nav_ros.egg-info/top_level.txt
+[0.969s] reading manifest file 'uav_nav_ros.egg-info/SOURCES.txt'
+[0.970s] writing manifest file 'uav_nav_ros.egg-info/SOURCES.txt'
+[0.982s] running build_ext
+[0.982s] Creating /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_ros/lib/python3.10/site-packages/uav-nav-ros.egg-link (link to .)
+[0.983s] Installing cf_driver script to /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_ros/lib/uav_nav_ros
+[0.983s] Installing mission_node script to /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_ros/lib/uav_nav_ros
+[0.984s] Installing mocap_bridge script to /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_ros/lib/uav_nav_ros
+[0.984s] Installing wall_publisher script to /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_ros/lib/uav_nav_ros
+[0.984s] 
+[0.984s] Installed /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/build/uav_nav_ros
+[0.984s] running symlink_data
+[1.009s] Invoked command in '/home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/build/uav_nav_ros' returned '0': AMENT_PREFIX_PATH=/home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces LD_LIBRARY_PATH=/home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/lib:${LD_LIBRARY_PATH} PS1=(uav) PYTHONPATH=/home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/build/uav_nav_ros/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_ros/lib/python3.10/site-packages:/home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/lib/python3.10/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(uav) /home/zoe/venvs/uav/bin/python -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/build/uav_nav_ros/build --no-deps symlink_data

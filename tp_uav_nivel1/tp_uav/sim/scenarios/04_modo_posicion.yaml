@@ -1,0 +1,8 @@
+description: "Seguidor en modo posicion (el CF cierra el lazo a bordo) con mas viento"
+params:
+  follower: {mode: position}
+sim:
+  seed: 4
+  origin: [-1.2, -1.0, 0.0]
+  cf: {wind_std: 0.15}
+expect: {outcome: DONE}

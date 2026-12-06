@@ -1,0 +1,17 @@
+description: Rafaga fuerte (+y) mientras espera en el OBJETIVO -> sale del ENTORNO
+params:
+  mission:
+    goal: [1.3, 1.6, 1.0]
+  safety: {max_tracking_error: 0.0}
+sim:
+  seed: 8
+  origin: [-1.2, -1.0, 0.0]
+  faults:
+  - type: gust
+    t0: 17.0
+    t1: 19.0
+    accel: [0.0, 6.0, 0.0]
+expect:
+  outcome: EMERGENCY
+  emergency_code: OUT_OF_BOUNDS
+  provoked: [OUT_OF_BOUNDS]

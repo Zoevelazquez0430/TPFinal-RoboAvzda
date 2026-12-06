@@ -1,0 +1,21 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from uav_nav_interfaces/srv/Takeoff.srv
+// generated code does not contain a copyright notice
+
+
+module uav_nav_interfaces {
+  module srv {
+    @verbatim (language="comment", text=
+      "Despegue de alto nivel: subir a `height` (absoluta, m) en `duration` (s)")
+    struct Takeoff_Request {
+      float height;
+
+      float duration;
+    };
+    struct Takeoff_Response {
+      boolean success;
+
+      string message;
+    };
+  };
+};

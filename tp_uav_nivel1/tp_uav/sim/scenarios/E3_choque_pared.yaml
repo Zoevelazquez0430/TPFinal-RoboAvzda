@@ -1,0 +1,15 @@
+description: Rafaga lateral justo al pasar por la ventana -> toca el borde de la PARED
+params:
+  safety: {max_tracking_error: 0.0}
+sim:
+  seed: 9
+  origin: [-1.2, -1.0, 0.0]
+  faults:
+  - type: gust
+    t0: 9.6
+    t1: 10.2
+    accel: [0.0, 6.0, 0.0]
+expect:
+  outcome: EMERGENCY
+  emergency_code: WALL_COLLISION
+  provoked: [WALL_COLLISION]

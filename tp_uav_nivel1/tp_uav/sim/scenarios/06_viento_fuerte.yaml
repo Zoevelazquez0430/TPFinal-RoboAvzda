@@ -1,0 +1,12 @@
+description: 'Viento fuerte: cumple todo salvo que baja unos cm de 0.50 m cerca del
+  punto de hover (hallazgo, ver doc)'
+params: {}
+sim:
+  seed: 6
+  origin: [-1.2, -1.0, 0.0]
+  cf:
+    wind_std: 0.35
+    wind_mean: [0.15, -0.1, 0.0]
+expect:
+  outcome: DONE
+  xfail: [Altura minima en crucero]

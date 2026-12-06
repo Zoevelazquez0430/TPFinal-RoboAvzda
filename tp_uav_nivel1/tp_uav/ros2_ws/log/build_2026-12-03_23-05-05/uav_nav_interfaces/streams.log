@@ -1,0 +1,265 @@
+[0.013s] Invoking command in '/home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/build/uav_nav_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble VIRTUAL_ENV_PROMPT=(uav) /usr/bin/cmake /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/src/uav_nav_interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces
+[0.071s] -- The C compiler identification is GNU 11.4.0
+[0.122s] -- The CXX compiler identification is GNU 11.4.0
+[0.130s] -- Detecting C compiler ABI info
+[0.198s] -- Detecting C compiler ABI info - done
+[0.205s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.205s] -- Detecting C compile features
+[0.206s] -- Detecting C compile features - done
+[0.208s] -- Detecting CXX compiler ABI info
+[0.279s] -- Detecting CXX compiler ABI info - done
+[0.285s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.285s] -- Detecting CXX compile features
+[0.286s] -- Detecting CXX compile features - done
+[0.290s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.423s] -- Found Python3: /home/zoe/venvs/uav/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.484s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.519s] -- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.523s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.530s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.568s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.602s] -- Found geometry_msgs: 4.9.2 (/opt/ros/humble/share/geometry_msgs/cmake)
+[0.897s] -- Found ament_cmake_ros: 0.10.1 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[1.127s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.400s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.432s] -- Found PythonInterp: /home/zoe/venvs/uav/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[1.435s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[1.461s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[1.461s] -- Using PYTHON_EXECUTABLE: /home/zoe/venvs/uav/bin/python3
+[1.461s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[1.462s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[1.479s] -- Found PythonExtra: .so  
+[1.601s] -- Configuring done
+[1.628s] -- Generating done
+[1.637s] -- Build files have been written to: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/build/uav_nav_interfaces
+[1.644s] Invoked command in '/home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/build/uav_nav_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble VIRTUAL_ENV_PROMPT=(uav) /usr/bin/cmake /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/src/uav_nav_interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces
+[1.647s] Invoking command in '/home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/build/uav_nav_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble VIRTUAL_ENV_PROMPT=(uav) /usr/bin/cmake --build /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/build/uav_nav_interfaces -- -j20 -l20
+[1.696s] [  2%] [34m[1mGenerating C code for ROS interfaces[0m
+[1.702s] [  4%] [34m[1mGenerating Rust code for ROS interfaces[0m
+[1.704s] [  6%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[1.714s] [  6%] Built target ament_cmake_python_symlink_uav_nav_interfaces
+[1.920s] running egg_info
+[1.920s] creating uav_nav_interfaces.egg-info
+[1.920s] writing uav_nav_interfaces.egg-info/PKG-INFO
+[1.920s] writing dependency_links to uav_nav_interfaces.egg-info/dependency_links.txt
+[1.920s] writing top-level names to uav_nav_interfaces.egg-info/top_level.txt
+[1.921s] writing manifest file 'uav_nav_interfaces.egg-info/SOURCES.txt'
+[1.923s] reading manifest file 'uav_nav_interfaces.egg-info/SOURCES.txt'
+[1.923s] writing manifest file 'uav_nav_interfaces.egg-info/SOURCES.txt'
+[1.924s] [  6%] Built target uav_nav_interfaces__rs
+[1.947s] [  6%] Built target ament_cmake_python_build_uav_nav_interfaces_egg
+[2.018s] [  6%] Built target uav_nav_interfaces__cpp
+[2.026s] [  8%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[2.030s] [ 12%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[2.030s] [ 12%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[2.034s] [ 16%] [32mBuilding C object CMakeFiles/uav_nav_interfaces__rosidl_generator_c.dir/rosidl_generator_c/uav_nav_interfaces/srv/detail/land__functions.c.o[0m
+[2.035s] [ 16%] [32mBuilding C object CMakeFiles/uav_nav_interfaces__rosidl_generator_c.dir/rosidl_generator_c/uav_nav_interfaces/srv/detail/takeoff__functions.c.o[0m
+[2.038s] [ 18%] [32mBuilding C object CMakeFiles/uav_nav_interfaces__rosidl_generator_c.dir/rosidl_generator_c/uav_nav_interfaces/srv/detail/go_to__functions.c.o[0m
+[2.108s] [ 20%] [32m[1mLinking C shared library libuav_nav_interfaces__rosidl_generator_c.so[0m
+[2.148s] [ 20%] Built target uav_nav_interfaces__rosidl_generator_c
+[2.160s] [ 22%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[2.160s] [ 27%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[2.160s] [ 27%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[2.293s] [ 33%] [32mBuilding CXX object CMakeFiles/uav_nav_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/uav_nav_interfaces/srv/takeoff__type_support.cpp.o[0m
+[2.293s] [ 33%] [32mBuilding CXX object CMakeFiles/uav_nav_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/uav_nav_interfaces/srv/detail/go_to__type_support.cpp.o[0m
+[2.293s] [ 33%] [32mBuilding CXX object CMakeFiles/uav_nav_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/uav_nav_interfaces/srv/detail/land__type_support.cpp.o[0m
+[2.295s] [ 39%] [32mBuilding CXX object CMakeFiles/uav_nav_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/uav_nav_interfaces/srv/land__type_support.cpp.o[0m
+[2.295s] [ 39%] [32mBuilding CXX object CMakeFiles/uav_nav_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/uav_nav_interfaces/srv/go_to__type_support.cpp.o[0m
+[2.296s] [ 39%] [32mBuilding CXX object CMakeFiles/uav_nav_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/uav_nav_interfaces/srv/detail/takeoff__type_support.cpp.o[0m
+[2.320s] [ 43%] [32mBuilding CXX object CMakeFiles/uav_nav_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/uav_nav_interfaces/srv/detail/dds_fastrtps/go_to__type_support.cpp.o[0m
+[2.320s] [ 43%] [32mBuilding CXX object CMakeFiles/uav_nav_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/uav_nav_interfaces/srv/detail/dds_fastrtps/land__type_support.cpp.o[0m
+[2.323s] [ 45%] [32mBuilding CXX object CMakeFiles/uav_nav_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/uav_nav_interfaces/srv/detail/dds_fastrtps/takeoff__type_support.cpp.o[0m
+[2.452s] [ 52%] [32mBuilding CXX object CMakeFiles/uav_nav_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/uav_nav_interfaces/srv/go_to__type_support.cpp.o[0m
+[2.452s] [ 52%] [32mBuilding CXX object CMakeFiles/uav_nav_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/uav_nav_interfaces/srv/takeoff__type_support.cpp.o[0m
+[2.452s] [ 52%] [32mBuilding CXX object CMakeFiles/uav_nav_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/uav_nav_interfaces/srv/land__type_support.cpp.o[0m
+[2.460s] [ 56%] [32mBuilding C object CMakeFiles/uav_nav_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/uav_nav_interfaces/srv/detail/takeoff__type_support.c.o[0m
+[2.461s] [ 56%] [32mBuilding C object CMakeFiles/uav_nav_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/uav_nav_interfaces/srv/detail/land__type_support.c.o[0m
+[2.461s] [ 58%] [32mBuilding C object CMakeFiles/uav_nav_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/uav_nav_interfaces/srv/detail/go_to__type_support.c.o[0m
+[2.487s] [ 60%] [32m[1mLinking CXX shared library libuav_nav_interfaces__rosidl_typesupport_c.so[0m
+[2.502s] [ 62%] [32m[1mLinking C shared library libuav_nav_interfaces__rosidl_typesupport_introspection_c.so[0m
+[2.546s] [ 62%] Built target uav_nav_interfaces__rosidl_typesupport_c
+[2.551s] [ 62%] Built target uav_nav_interfaces__rosidl_typesupport_introspection_c
+[2.633s] [ 64%] [32m[1mLinking CXX shared library libuav_nav_interfaces__rosidl_typesupport_cpp.so[0m
+[2.640s] [ 68%] [32mBuilding CXX object CMakeFiles/uav_nav_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/uav_nav_interfaces/srv/detail/land__type_support_c.cpp.o[0m
+[2.640s] [ 68%] [32mBuilding CXX object CMakeFiles/uav_nav_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/uav_nav_interfaces/srv/detail/go_to__type_support_c.cpp.o[0m
+[2.642s] [ 70%] [32mBuilding CXX object CMakeFiles/uav_nav_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/uav_nav_interfaces/srv/detail/takeoff__type_support_c.cpp.o[0m
+[2.682s] [ 70%] Built target uav_nav_interfaces__rosidl_typesupport_cpp
+[2.733s] [ 72%] [32m[1mLinking CXX shared library libuav_nav_interfaces__rosidl_typesupport_fastrtps_cpp.so[0m
+[2.743s] [ 75%] [32m[1mLinking CXX shared library libuav_nav_interfaces__rosidl_typesupport_introspection_cpp.so[0m
+[2.802s] [ 75%] Built target uav_nav_interfaces__rosidl_typesupport_introspection_cpp
+[2.805s] [ 75%] Built target uav_nav_interfaces__rosidl_typesupport_fastrtps_cpp
+[2.888s] [ 77%] [32m[1mLinking CXX shared library libuav_nav_interfaces__rosidl_typesupport_fastrtps_c.so[0m
+[2.945s] [ 77%] Built target uav_nav_interfaces__rosidl_typesupport_fastrtps_c
+[2.969s] [ 77%] Built target uav_nav_interfaces
+[2.987s] [ 79%] [34m[1mGenerating Python code for ROS interfaces[0m
+[3.459s] [ 79%] Built target uav_nav_interfaces__py
+[3.484s] [ 85%] [32mBuilding C object CMakeFiles/uav_nav_interfaces__rosidl_generator_py.dir/rosidl_generator_py/uav_nav_interfaces/srv/_land_s.c.o[0m
+[3.484s] [ 85%] [32mBuilding C object CMakeFiles/uav_nav_interfaces__rosidl_generator_py.dir/rosidl_generator_py/uav_nav_interfaces/srv/_go_to_s.c.o[0m
+[3.484s] [ 85%] [32mBuilding C object CMakeFiles/uav_nav_interfaces__rosidl_generator_py.dir/rosidl_generator_py/uav_nav_interfaces/srv/_takeoff_s.c.o[0m
+[3.579s] [ 87%] [32m[1mLinking C shared library rosidl_generator_py/uav_nav_interfaces/libuav_nav_interfaces__rosidl_generator_py.so[0m
+[3.627s] [ 87%] Built target uav_nav_interfaces__rosidl_generator_py
+[3.649s] [ 89%] [32mBuilding C object CMakeFiles/uav_nav_interfaces__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/uav_nav_interfaces/_uav_nav_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[3.649s] [ 91%] [32mBuilding C object CMakeFiles/uav_nav_interfaces__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/uav_nav_interfaces/_uav_nav_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[3.649s] [ 93%] [32mBuilding C object CMakeFiles/uav_nav_interfaces__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/uav_nav_interfaces/_uav_nav_interfaces_s.ep.rosidl_typesupport_c.c.o[0m
+[3.732s] [ 95%] [32m[1mLinking C shared library rosidl_generator_py/uav_nav_interfaces/uav_nav_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.732s] [ 97%] [32m[1mLinking C shared library rosidl_generator_py/uav_nav_interfaces/uav_nav_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.751s] [100%] [32m[1mLinking C shared library rosidl_generator_py/uav_nav_interfaces/uav_nav_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.772s] [100%] Built target uav_nav_interfaces__rosidl_typesupport_c__pyext
+[3.772s] [100%] Built target uav_nav_interfaces__rosidl_typesupport_introspection_c__pyext
+[3.789s] [100%] Built target uav_nav_interfaces__rosidl_typesupport_fastrtps_c__pyext
+[3.799s] Invoked command in '/home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/build/uav_nav_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble VIRTUAL_ENV_PROMPT=(uav) /usr/bin/cmake --build /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/build/uav_nav_interfaces -- -j20 -l20
+[3.809s] Invoking command in '/home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/build/uav_nav_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble VIRTUAL_ENV_PROMPT=(uav) /usr/bin/cmake --install /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/build/uav_nav_interfaces
+[3.815s] -- Install configuration: ""
+[3.816s] -- Execute custom install script
+[3.816s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/ament_index/resource_index/rosidl_interfaces/uav_nav_interfaces
+[3.824s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/include/uav_nav_interfaces/uav_nav_interfaces/msg/rosidl_generator_c__visibility_control.h
+[3.834s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/include/uav_nav_interfaces/uav_nav_interfaces/srv/detail/go_to__functions.h
+[3.840s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/include/uav_nav_interfaces/uav_nav_interfaces/srv/detail/go_to__struct.h
+[3.846s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/include/uav_nav_interfaces/uav_nav_interfaces/srv/detail/go_to__type_support.h
+[3.855s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/include/uav_nav_interfaces/uav_nav_interfaces/srv/detail/land__functions.h
+[3.865s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/include/uav_nav_interfaces/uav_nav_interfaces/srv/detail/land__struct.h
+[3.876s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/include/uav_nav_interfaces/uav_nav_interfaces/srv/detail/land__type_support.h
+[3.885s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/include/uav_nav_interfaces/uav_nav_interfaces/srv/detail/takeoff__functions.h
+[3.893s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/include/uav_nav_interfaces/uav_nav_interfaces/srv/detail/takeoff__struct.h
+[3.900s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/include/uav_nav_interfaces/uav_nav_interfaces/srv/detail/takeoff__type_support.h
+[3.910s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/include/uav_nav_interfaces/uav_nav_interfaces/srv/go_to.h
+[3.919s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/include/uav_nav_interfaces/uav_nav_interfaces/srv/land.h
+[3.929s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/include/uav_nav_interfaces/uav_nav_interfaces/srv/takeoff.h
+[3.939s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/environment/library_path.sh
+[3.946s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/environment/library_path.dsv
+[3.956s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/include/uav_nav_interfaces/uav_nav_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[3.969s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/include/uav_nav_interfaces/uav_nav_interfaces/srv/detail/go_to__rosidl_typesupport_fastrtps_c.h
+[3.980s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/include/uav_nav_interfaces/uav_nav_interfaces/srv/detail/land__rosidl_typesupport_fastrtps_c.h
+[3.991s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/include/uav_nav_interfaces/uav_nav_interfaces/srv/detail/takeoff__rosidl_typesupport_fastrtps_c.h
+[4.001s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/include/uav_nav_interfaces/uav_nav_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[4.008s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/include/uav_nav_interfaces/uav_nav_interfaces/srv/detail/go_to__rosidl_typesupport_introspection_c.h
+[4.017s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/include/uav_nav_interfaces/uav_nav_interfaces/srv/detail/land__rosidl_typesupport_introspection_c.h
+[4.024s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/include/uav_nav_interfaces/uav_nav_interfaces/srv/detail/takeoff__rosidl_typesupport_introspection_c.h
+[4.032s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/include/uav_nav_interfaces/uav_nav_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[4.041s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/include/uav_nav_interfaces/uav_nav_interfaces/srv/detail/go_to__builder.hpp
+[4.050s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/include/uav_nav_interfaces/uav_nav_interfaces/srv/detail/go_to__struct.hpp
+[4.060s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/include/uav_nav_interfaces/uav_nav_interfaces/srv/detail/go_to__traits.hpp
+[4.070s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/include/uav_nav_interfaces/uav_nav_interfaces/srv/detail/go_to__type_support.hpp
+[4.081s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/include/uav_nav_interfaces/uav_nav_interfaces/srv/detail/land__builder.hpp
+[4.090s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/include/uav_nav_interfaces/uav_nav_interfaces/srv/detail/land__struct.hpp
+[4.099s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/include/uav_nav_interfaces/uav_nav_interfaces/srv/detail/land__traits.hpp
+[4.105s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/include/uav_nav_interfaces/uav_nav_interfaces/srv/detail/land__type_support.hpp
+[4.111s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/include/uav_nav_interfaces/uav_nav_interfaces/srv/detail/takeoff__builder.hpp
+[4.119s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/include/uav_nav_interfaces/uav_nav_interfaces/srv/detail/takeoff__struct.hpp
+[4.125s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/include/uav_nav_interfaces/uav_nav_interfaces/srv/detail/takeoff__traits.hpp
+[4.131s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/include/uav_nav_interfaces/uav_nav_interfaces/srv/detail/takeoff__type_support.hpp
+[4.141s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/include/uav_nav_interfaces/uav_nav_interfaces/srv/go_to.hpp
+[4.149s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/include/uav_nav_interfaces/uav_nav_interfaces/srv/land.hpp
+[4.156s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/include/uav_nav_interfaces/uav_nav_interfaces/srv/takeoff.hpp
+[4.163s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/include/uav_nav_interfaces/uav_nav_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[4.170s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/include/uav_nav_interfaces/uav_nav_interfaces/srv/detail/go_to__rosidl_typesupport_fastrtps_cpp.hpp
+[4.181s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/include/uav_nav_interfaces/uav_nav_interfaces/srv/detail/land__rosidl_typesupport_fastrtps_cpp.hpp
+[4.189s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/include/uav_nav_interfaces/uav_nav_interfaces/srv/detail/takeoff__rosidl_typesupport_fastrtps_cpp.hpp
+[4.197s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/include/uav_nav_interfaces/uav_nav_interfaces/srv/detail/go_to__rosidl_typesupport_introspection_cpp.hpp
+[4.204s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/include/uav_nav_interfaces/uav_nav_interfaces/srv/detail/land__rosidl_typesupport_introspection_cpp.hpp
+[4.211s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/include/uav_nav_interfaces/uav_nav_interfaces/srv/detail/takeoff__rosidl_typesupport_introspection_cpp.hpp
+[4.219s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/environment/pythonpath.sh
+[4.229s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/environment/pythonpath.dsv
+[4.238s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/lib/python3.10/site-packages/uav_nav_interfaces-0.1.0-py3.10.egg-info/PKG-INFO
+[4.245s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/lib/python3.10/site-packages/uav_nav_interfaces-0.1.0-py3.10.egg-info/SOURCES.txt
+[4.251s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/lib/python3.10/site-packages/uav_nav_interfaces-0.1.0-py3.10.egg-info/dependency_links.txt
+[4.258s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/lib/python3.10/site-packages/uav_nav_interfaces-0.1.0-py3.10.egg-info/top_level.txt
+[4.264s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/lib/python3.10/site-packages/uav_nav_interfaces/__init__.py
+[4.270s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/lib/python3.10/site-packages/uav_nav_interfaces/_uav_nav_interfaces_s.ep.rosidl_typesupport_c.c
+[4.277s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/lib/python3.10/site-packages/uav_nav_interfaces/_uav_nav_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[4.283s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/lib/python3.10/site-packages/uav_nav_interfaces/_uav_nav_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[4.289s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/lib/python3.10/site-packages/uav_nav_interfaces/libuav_nav_interfaces__rosidl_generator_py.so
+[4.297s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/lib/python3.10/site-packages/uav_nav_interfaces/srv/__init__.py
+[4.304s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/lib/python3.10/site-packages/uav_nav_interfaces/srv/_go_to.py
+[4.311s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/lib/python3.10/site-packages/uav_nav_interfaces/srv/_go_to_s.c
+[4.317s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/lib/python3.10/site-packages/uav_nav_interfaces/srv/_land.py
+[4.323s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/lib/python3.10/site-packages/uav_nav_interfaces/srv/_land_s.c
+[4.329s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/lib/python3.10/site-packages/uav_nav_interfaces/srv/_takeoff.py
+[4.337s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/lib/python3.10/site-packages/uav_nav_interfaces/srv/_takeoff_s.c
+[4.344s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/lib/python3.10/site-packages/uav_nav_interfaces/uav_nav_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[4.351s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/lib/python3.10/site-packages/uav_nav_interfaces/uav_nav_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[4.362s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/lib/python3.10/site-packages/uav_nav_interfaces/uav_nav_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[4.371s] -- Up-to-date symlink: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/lib/python3.10/site-packages/uav_nav_interfaces/uav_nav_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[4.372s] -- Up-to-date symlink: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/lib/python3.10/site-packages/uav_nav_interfaces/uav_nav_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[4.372s] -- Up-to-date symlink: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/lib/python3.10/site-packages/uav_nav_interfaces/uav_nav_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[4.372s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/rust/Cargo.toml
+[4.378s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/rust/build.rs
+[4.385s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/rust/src/lib.rs
+[4.391s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/rust/src/srv.rs
+[4.400s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/rust/src/srv/rmw.rs
+[4.407s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/srv/Takeoff.idl
+[4.413s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/srv/Land.idl
+[4.419s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/srv/GoTo.idl
+[4.427s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/srv/Takeoff.srv
+[4.436s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/srv/Takeoff_Request.msg
+[4.444s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/srv/Takeoff_Response.msg
+[4.451s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/srv/Land.srv
+[4.461s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/srv/Land_Request.msg
+[4.469s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/srv/Land_Response.msg
+[4.480s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/srv/GoTo.srv
+[4.486s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/srv/GoTo_Request.msg
+[4.494s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/srv/GoTo_Response.msg
+[4.503s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/ament_index/resource_index/package_run_dependencies/uav_nav_interfaces
+[4.509s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/ament_index/resource_index/parent_prefix_path/uav_nav_interfaces
+[4.517s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/environment/ament_prefix_path.sh
+[4.525s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/environment/ament_prefix_path.dsv
+[4.532s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/environment/path.sh
+[4.542s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/environment/path.dsv
+[4.550s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/local_setup.bash
+[4.557s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/local_setup.sh
+[4.567s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/local_setup.zsh
+[4.575s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/local_setup.dsv
+[4.580s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/package.dsv
+[4.587s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/ament_index/resource_index/packages/uav_nav_interfaces
+[4.594s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/cmake/rosidl_cmake-extras.cmake
+[4.602s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[4.610s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[4.616s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[4.623s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[4.629s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[4.636s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[4.645s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/cmake/rosidl_cmake_aggregate_target-extras.cmake
+[4.654s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/cmake/uav_nav_interfacesConfig.cmake
+[4.661s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/cmake/uav_nav_interfacesConfig-version.cmake
+[4.670s] -- Symlinking: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/package.xml
+[4.677s] -- Installing: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/lib/libuav_nav_interfaces__rosidl_generator_c.so
+[4.677s] -- Set runtime path of "/home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/lib/libuav_nav_interfaces__rosidl_generator_c.so" to ""
+[4.677s] -- Installing: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/lib/libuav_nav_interfaces__rosidl_typesupport_fastrtps_c.so
+[4.677s] -- Set runtime path of "/home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/lib/libuav_nav_interfaces__rosidl_typesupport_fastrtps_c.so" to ""
+[4.678s] -- Installing: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/lib/libuav_nav_interfaces__rosidl_typesupport_introspection_c.so
+[4.678s] -- Set runtime path of "/home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/lib/libuav_nav_interfaces__rosidl_typesupport_introspection_c.so" to ""
+[4.678s] -- Installing: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/lib/libuav_nav_interfaces__rosidl_typesupport_c.so
+[4.678s] -- Set runtime path of "/home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/lib/libuav_nav_interfaces__rosidl_typesupport_c.so" to ""
+[4.679s] -- Installing: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/lib/libuav_nav_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[4.679s] -- Set runtime path of "/home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/lib/libuav_nav_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""
+[4.679s] -- Installing: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/lib/libuav_nav_interfaces__rosidl_typesupport_introspection_cpp.so
+[4.679s] -- Set runtime path of "/home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/lib/libuav_nav_interfaces__rosidl_typesupport_introspection_cpp.so" to ""
+[4.679s] -- Installing: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/lib/libuav_nav_interfaces__rosidl_typesupport_cpp.so
+[4.679s] -- Set runtime path of "/home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/lib/libuav_nav_interfaces__rosidl_typesupport_cpp.so" to ""
+[4.707s] Listing '/home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/lib/python3.10/site-packages/uav_nav_interfaces'...
+[4.707s] Compiling '/home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/lib/python3.10/site-packages/uav_nav_interfaces/__init__.py'...
+[4.707s] Listing '/home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/lib/python3.10/site-packages/uav_nav_interfaces/srv'...
+[4.707s] Compiling '/home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/lib/python3.10/site-packages/uav_nav_interfaces/srv/__init__.py'...
+[4.708s] Compiling '/home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/lib/python3.10/site-packages/uav_nav_interfaces/srv/_go_to.py'...
+[4.708s] Compiling '/home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/lib/python3.10/site-packages/uav_nav_interfaces/srv/_land.py'...
+[4.708s] Compiling '/home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/lib/python3.10/site-packages/uav_nav_interfaces/srv/_takeoff.py'...
+[4.711s] -- Installing: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/lib/libuav_nav_interfaces__rosidl_generator_py.so
+[4.711s] -- Set runtime path of "/home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/lib/libuav_nav_interfaces__rosidl_generator_py.so" to ""
+[4.711s] -- Installing: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/cmake/export_uav_nav_interfaces__rosidl_generator_cExport.cmake
+[4.711s] -- Installing: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/cmake/export_uav_nav_interfaces__rosidl_generator_cExport-noconfig.cmake
+[4.711s] -- Installing: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/cmake/export_uav_nav_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[4.712s] -- Installing: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/cmake/export_uav_nav_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[4.712s] -- Installing: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/cmake/uav_nav_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[4.712s] -- Installing: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/cmake/uav_nav_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[4.712s] -- Installing: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/cmake/uav_nav_interfaces__rosidl_typesupport_cExport.cmake
+[4.712s] -- Installing: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/cmake/uav_nav_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[4.712s] -- Installing: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/cmake/export_uav_nav_interfaces__rosidl_generator_cppExport.cmake
+[4.712s] -- Installing: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/cmake/export_uav_nav_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[4.712s] -- Installing: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/cmake/export_uav_nav_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[4.712s] -- Installing: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/cmake/uav_nav_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[4.712s] -- Installing: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/cmake/uav_nav_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[4.712s] -- Installing: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/cmake/uav_nav_interfaces__rosidl_typesupport_cppExport.cmake
+[4.712s] -- Installing: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/cmake/uav_nav_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[4.712s] -- Installing: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/cmake/export_uav_nav_interfaces__rosidl_generator_pyExport.cmake
+[4.712s] -- Installing: /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/install/uav_nav_interfaces/share/uav_nav_interfaces/cmake/export_uav_nav_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[4.714s] Invoked command in '/home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/build/uav_nav_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble VIRTUAL_ENV_PROMPT=(uav) /usr/bin/cmake --install /home/zoe/Desktop/RobaAvzd/TP final/tp_uav_nivel1/tp_uav/ros2_ws/build/uav_nav_interfaces
